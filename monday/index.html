@@ -141,9 +141,9 @@ if(ho){const u=M.t<.11?1:1-ez(seg(M.t,.11,.34)),q=p===2?1:0,sx=x0+w*SO[q][0],sy=
 cx.lineCap='round';for(const[a,i]of[[.104,1],[.088,0],[.0715,1]]){cx.beginPath();cx.moveTo(bx,by);cx.quadraticCurveTo(kx,ky,vx,vy);cx.lineWidth=w*a;cx.strokeStyle=C[i];cx.stroke()}cx.lineCap='butt';
 if(iv.complete&&iv.naturalWidth)cx.drawImage(iv,q*460,0,460,543,x0,y0+dy,w,h);
 hm=()=>{hammer(hx,hy,el,len,un,GW*mix(.17,.03,Math.min(1,u*2.4)));if(it.complete&&it.naturalWidth){cx.save();cx.translate(hx,hy);cx.rotate(r);cx.drawImage(it,-z*.5,-z*.62,z,z*it.naturalHeight/it.naturalWidth);cx.restore()}};if(u<.35){hm();hm=null}}}
-for(const b of B)if((RW||!b.out&&b.y>=GY-S*3)&&!ue(b))e1(b);if(RW)DAY[0].forEach((ch,i)=>{if(RW.t>nao(i)){const m=mk(ch);cx.drawImage(m.c,tx()-m.w/2-m.p,yt(i)-m.p,m.cw,m.hh)}});hm&&hm();
+for(const b of B)if((RW||!b.out&&b.y>=GY-S*3)&&!ue(b))e1(b);if(RW)DAY[0].forEach((ch,i)=>{if(RW.t>nao(i)){const m=mk(ch);cx.drawImage(m.c,tx()-m.w/2-m.p,yt(i)-m.p,m.cw,m.hh)}});if(hm){for(const p of P)if(p.ty===4&&p.y-(p.s||S*.2)>=ag)ep(p);hm()}
 cx.setTransform(D,0,0,D,0,0);cx.fillStyle=C[0];cx.fillRect(0,GY,W,H-GY);cx.fillStyle=C[2];cx.fillRect(0,GY,W,Math.max(3,S*.022));cx.translate(ox,oy);
-for(const p of P)if(p.ty===1||(p.ty!==3&&p.y-(p.s||S*.2)>=ag))ep(p)};
+for(const p of P)if(p.ty===1||(p.ty!==3&&!(hm&&p.ty===4)&&p.y-(p.s||S*.2)>=ag))ep(p)};
 const ep=p=>{if(p.t<0)return;const u=p.t/p.T;if(p.ty===1){const r=S*.30*p.k*(.55+.6*eo(Math.min(1,u*2.2)))*(u>.7?1-(u-.7)/.3*.5:1);cx.lineJoin='round';star(cx,p.x,p.y,r,p.a);cx.fillStyle=C[1];cx.strokeStyle=C[0];cx.lineWidth=S*.03;cx.stroke();cx.fill();star(cx,p.x,p.y,r*.62,p.a+.2);cx.fillStyle=C[2];cx.fill()}
 else if(p.ty===0){cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.beginPath();cx.moveTo(-p.s,-p.s*.7);cx.lineTo(p.s,-p.s*.3);cx.lineTo(-p.s*.2,p.s);cx.closePath();cx.lineWidth=2.4;cx.lineJoin='round';cx.strokeStyle=C[1];cx.stroke();cx.fillStyle=C[p.i];cx.fill();cx.restore()}
 else if(p.ty===2){const r=p.s*Math.sin(PI*Math.min(1,.18+u*.82))**.7;if(r>.6){cx.beginPath();cx.arc(p.x,p.y,r,0,7);cx.fillStyle=C[1];cx.fill();cx.lineWidth=S*.018;cx.strokeStyle=C[0];cx.stroke()}}
